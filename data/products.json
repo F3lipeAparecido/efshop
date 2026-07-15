@@ -1,0 +1,74 @@
+[
+  {
+    "id": "p-azeite-extra",
+    "name": "Azeite Extra Virgem 500ml",
+    "category": "Alimentos",
+    "price": "R$ 24,90",
+    "description": "Azeite de oliva extra virgem, acidez baixa, ideal para o dia a dia.",
+    "image": null
+  },
+  {
+    "id": "p-cafe-especial",
+    "name": "Café Especial Torrado 1kg",
+    "category": "Alimentos",
+    "price": "R$ 32,50",
+    "description": "Blend encorpado, torra média, embalagem com válvula.",
+    "image": null
+  },
+  {
+    "id": "p-suco-integral",
+    "name": "Suco Integral 1L",
+    "category": "Bebidas",
+    "price": "R$ 9,90",
+    "description": "Sem adição de açúcar, sabores variados.",
+    "image": null
+  },
+  {
+    "id": "p-agua-gas",
+    "name": "Água com Gás Caixa (12un)",
+    "category": "Bebidas",
+    "price": "R$ 28,90",
+    "description": "Caixa fechada, ideal para revenda ou consumo em casa.",
+    "image": null
+  },
+  {
+    "id": "p-sabonete-kit",
+    "name": "Kit Sabonete Hidratante (4un)",
+    "category": "Higiene",
+    "price": "R$ 14,90",
+    "description": "Fragrâncias suaves, pele macia e hidratada.",
+    "image": null
+  },
+  {
+    "id": "p-multiuso",
+    "name": "Limpador Multiuso 1L",
+    "category": "Limpeza",
+    "price": "R$ 8,50",
+    "description": "Remove gordura e sujeira pesada em qualquer superfície.",
+    "image": null
+  },
+  {
+    "id": "p-racao-premium",
+    "name": "Ração Premium Cães 10,1kg",
+    "category": "Pet Shop",
+    "price": "R$ 119,90",
+    "description": "Nutrição completa para cães adultos de todos os portes.",
+    "image": null
+  },
+  {
+    "id": "p-chocolate-caixa",
+    "name": "Caixa de Chocolates Sortidos 250g",
+    "category": "Bomboniere",
+    "price": "R$ 22,90",
+    "description": "Sortimento de trufas e bombons, ótimo para presentear.",
+    "image": null
+  },
+  {
+    "id": "24c1c0d7-6b0a-45ea-9d14-45d6f7786eb8",
+    "name": "Copo de Vidro",
+    "price": "24,90",
+    "category": "Bebidas",
+    "description": "Um copo de virdro test",
+    "image": null
+  }
+]
